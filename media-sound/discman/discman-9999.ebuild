@@ -26,11 +26,11 @@ inherit git-r3
 DESCRIPTION="A CD player designed for Raspberry Pi"
 
 # Homepage, not used by Portage directly but handy for developer reference
-HOMEPAGE="https://github.com/nirjacobson/Discman"
+HOMEPAGE="git@github.com:nirjacobson/Discman"
 
 # Point to any required sources; these will be automatically downloaded by
 # Portage.
-EGIT_REPO_URI="https://github.com/nirjacobson/Discman.git"
+EGIT_REPO_URI="git@github.com:nirjacobson/Discman.git"
 
 # Source directory; the dir where the sources can be found (automatically
 # unpacked) inside ${WORKDIR}.  The default value for S is ${WORKDIR}/${P}

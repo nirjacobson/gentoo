@@ -30,7 +30,7 @@ HOMEPAGE="https://nirjacobson.com/graphics"
 
 # Point to any required sources; these will be automatically downloaded by
 # Portage.
-EGIT_REPO_URI="https://github.com/nirjacobson/Voxel.git"
+EGIT_REPO_URI="git@github.com:nirjacobson/Voxel.git"
 
 if [[ ! "$USE" =~ "vulkan" ]]; then
 	EGIT_BRANCH="10-final-opengl"

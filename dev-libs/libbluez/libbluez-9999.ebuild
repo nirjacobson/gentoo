@@ -26,11 +26,11 @@ inherit git-r3
 DESCRIPTION="A C++ interface to Bluez using DBus."
 
 # Homepage, not used by Portage directly but handy for developer reference
-HOMEPAGE="https://github.com/nirjacobson/libbluez"
+HOMEPAGE="git@github.com:nirjacobson/libbluez"
 
 # Point to any required sources; these will be automatically downloaded by
 # Portage.
-EGIT_REPO_URI="https://github.com/nirjacobson/libbluez.git"
+EGIT_REPO_URI="git@github.com:nirjacobson/libbluez.git"
 
 # Source directory; the dir where the sources can be found (automatically
 # unpacked) inside ${WORKDIR}.  The default value for S is ${WORKDIR}/${P}
