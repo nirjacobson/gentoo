@@ -30,7 +30,7 @@ HOMEPAGE="https://nirjacobson.com/graphics"
 
 # Point to any required sources; these will be automatically downloaded by
 # Portage.
-EGIT_REPO_URI="git@github.com:nirjacobson/QCollada.git"
+EGIT_REPO_URI="git@github-qcollada:nirjacobson/QCollada.git"
 
 # Source directory; the dir where the sources can be found (automatically
 # unpacked) inside ${WORKDIR}.  The default value for S is ${WORKDIR}/${P}
